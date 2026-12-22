@@ -11,6 +11,10 @@
   </p>
 </p>
 
+<p align="center">
+  <strong>Native Falcon Eyes technology</strong> · Agent Fabric is part of <a href="https://falconoon.com/">Falcon Eyes</a> · Docs: <a href="https://docs.falconoon.com">docs.falconoon.com</a>
+</p>
+
 ---
 
 A policy-driven task router that dispatches coding tasks to local open-weight models via [Ollama](https://ollama.com), saving **79% of frontier API costs** while maintaining **96% accuracy** through intelligent fallback.
